@@ -3,7 +3,7 @@
     "storeId": "1238",
     "storeName": "Giant Eagle #1238, 4453 Liberty Ave, Vermilion",
     "status": "ok",
-    "fetchedAt": "2026-12-13T12:30:05.961Z",
+    "fetchedAt": "2026-12-13T13:41:35.715Z",
     "prices": {
       "gbeef": {
         "price": 3.99,
@@ -550,6 +550,27 @@
         "size": "12 oz",
         "brand": "Velveeta",
         "fetchedAt": "2026-12-13T12:30:05.872Z"
+      },
+      "mayo": {
+        "price": 4.49,
+        "product": "Giant Eagle Mayo",
+        "size": "30 fl. oz",
+        "brand": "Giant Eagle",
+        "fetchedAt": "2026-12-13T13:40:26.313Z"
+      },
+      "celery": {
+        "price": 2.49,
+        "product": "Celery",
+        "size": null,
+        "brand": "Produce",
+        "fetchedAt": "2026-12-13T13:40:33.581Z"
+      },
+      "canchicken": {
+        "price": 5.79,
+        "product": "Swanson White Premium Chunk Chicken Breast Chicken, 12.5 oz Can",
+        "size": "12.5 oz",
+        "brand": "Swanson®",
+        "fetchedAt": "2026-12-13T13:41:35.613Z"
       }
     }
   },
@@ -943,7 +964,7 @@
     "storeId": "",
     "storeName": "Meijer, 5350 N Leavitt Rd, Lorain (weekly ad + public prices; meijer.com not accessed)",
     "status": "ok (weekly ad 12/9 to 12/15: 259 ad items, 20 matched)",
-    "fetchedAt": "2026-12-13T12:30:11.663Z",
+    "fetchedAt": "2026-12-13T13:40:33.798Z",
     "prices": {
       "gbeef": {
         "price": 4.79,
@@ -953,7 +974,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $4.79 lb",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "spaghetti": {
         "price": 1.19,
@@ -988,7 +1009,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale 3/ $6.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "amcheese": {
         "price": 2,
@@ -998,7 +1019,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale 3/ $6.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "bacon": {
         "price": 3.79,
@@ -1008,7 +1029,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $3.79",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "hbuns": {
         "price": 3.29,
@@ -1159,7 +1180,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale 2/ $5.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "sourcream": {
         "price": 2.49,
@@ -1169,7 +1190,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $2.49",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "macbox": {
         "price": 2.49,
@@ -1179,7 +1200,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale price $2.49",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "sauce": {
         "price": 1.33,
@@ -1189,7 +1210,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale 3/ $4.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "fries": {
         "price": 4,
@@ -1199,7 +1220,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale 2/ $8.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "cereal": {
         "price": 4.99,
@@ -1209,7 +1230,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $4.99",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "ketchup": {
         "price": 2.99,
@@ -1219,7 +1240,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $2.99",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "mustard": {
         "price": 3.79,
@@ -1229,7 +1250,7 @@
         "validThrough": "2026-12-15",
         "adText": "$3.79",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "granola": {
         "price": 4.49,
@@ -1239,7 +1260,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $4.49",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "greenbeans": {
         "price": 1,
@@ -1249,7 +1270,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale $1.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       },
       "ramen": {
         "price": 0.33,
@@ -1259,7 +1280,7 @@
         "validThrough": "2026-12-15",
         "adText": "sale 3/ $1.00",
         "source": "Meijer weekly ad via retailshout.com",
-        "fetchedAt": "2026-12-13T12:30:11.659Z"
+        "fetchedAt": "2026-12-13T13:40:33.793Z"
       }
     }
   }
