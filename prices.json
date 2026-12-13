@@ -3,7 +3,7 @@
     "storeId": "1238",
     "storeName": "Giant Eagle #1238, 4453 Liberty Ave, Vermilion",
     "status": "ok",
-    "fetchedAt": "2026-12-13T13:41:35.715Z",
+    "fetchedAt": "2026-12-13T13:58:51.116Z",
     "prices": {
       "gbeef": {
         "price": 3.99,
@@ -551,26 +551,12 @@
         "brand": "Velveeta",
         "fetchedAt": "2026-12-13T12:30:05.872Z"
       },
-      "mayo": {
-        "price": 4.49,
-        "product": "Giant Eagle Mayo",
-        "size": "30 fl. oz",
+      "chickensaladtub": {
+        "price": 6.99,
+        "product": "Giant Eagle Chicken Salad, Homestyle",
+        "size": "8 oz",
         "brand": "Giant Eagle",
-        "fetchedAt": "2026-12-13T13:40:26.313Z"
-      },
-      "celery": {
-        "price": 2.49,
-        "product": "Celery",
-        "size": null,
-        "brand": "Produce",
-        "fetchedAt": "2026-12-13T13:40:33.581Z"
-      },
-      "canchicken": {
-        "price": 5.79,
-        "product": "Swanson White Premium Chunk Chicken Breast Chicken, 12.5 oz Can",
-        "size": "12.5 oz",
-        "brand": "Swanson®",
-        "fetchedAt": "2026-12-13T13:41:35.613Z"
+        "fetchedAt": "2026-12-13T13:58:51.024Z"
       }
     }
   },
